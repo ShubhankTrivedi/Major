@@ -1,0 +1,90 @@
+{
+  "Bulging_Eyes": {
+    "overview": "Bulging eyes (proptosis) can be linked to thyroid eye disease, inflammation, or orbital conditions and needs specialist review.",
+    "immediate_steps": [
+      "Book ophthalmology consultation soon for full eye exam.",
+      "Avoid rubbing eyes and protect them from dust/dry air."
+    ],
+    "home_care": [
+      "Use lubricating eye drops if dryness is present.",
+      "Sleep with head slightly elevated to reduce swelling."
+    ],
+    "when_to_see_doctor": [
+      "See eye specialist within a few days.",
+      "Urgent care if pain, double vision, or fast worsening occurs."
+    ],
+    "emergency_signs": [
+      "Sudden vision loss, severe pain, redness with fever, or inability to move eye needs emergency care."
+    ]
+  },
+  "Cataracts": {
+    "overview": "Cataract causes lens clouding and gradual vision blur; treatment is usually planned with an ophthalmologist.",
+    "immediate_steps": [
+      "Schedule a comprehensive eye exam.",
+      "Improve lighting and avoid night driving if vision is poor."
+    ],
+    "home_care": [
+      "Wear anti-glare UV-protective glasses.",
+      "Manage diabetes and blood pressure to slow progression."
+    ],
+    "when_to_see_doctor": [
+      "Routine ophthalmology review in coming weeks.",
+      "Earlier if daily activities are affected."
+    ],
+    "emergency_signs": [
+      "Sudden painful red eye, nausea, or rapid vision loss needs urgent care."
+    ]
+  },
+  "Crossed_Eyes": {
+    "overview": "Crossed eyes (strabismus) may cause double vision or visual strain and should be assessed by an eye specialist.",
+    "immediate_steps": [
+      "Arrange ophthalmology/strabismus clinic evaluation.",
+      "Avoid activities requiring sharp depth perception if vision is unstable."
+    ],
+    "home_care": [
+      "Follow prescribed glasses or patching if advised.",
+      "Limit eye strain and take frequent visual breaks."
+    ],
+    "when_to_see_doctor": [
+      "Schedule specialist review soon.",
+      "Urgent review for sudden onset in adults with headache/neurologic symptoms."
+    ],
+    "emergency_signs": [
+      "Sudden crossed eyes with severe headache, weakness, speech changes, or double vision is emergency."
+    ]
+  },
+  "Glaucoma": {
+    "overview": "Glaucoma can damage the optic nerve and vision permanently if untreated.",
+    "immediate_steps": [
+      "Book urgent ophthalmology evaluation for eye pressure and optic nerve testing.",
+      "Do not delay treatment if glaucoma is suspected."
+    ],
+    "home_care": [
+      "Use prescribed eye drops exactly as directed.",
+      "Keep regular follow-up to prevent progression."
+    ],
+    "when_to_see_doctor": [
+      "Specialist review should be prompt (days, not months)."
+    ],
+    "emergency_signs": [
+      "Severe eye pain, halos, headache, nausea, and sudden blur may indicate acute glaucoma emergency."
+    ]
+  },
+  "Uveitis": {
+    "overview": "Uveitis is eye inflammation that can threaten vision without timely treatment.",
+    "immediate_steps": [
+      "Seek ophthalmology review urgently.",
+      "Avoid self-medicating steroid drops unless prescribed by eye specialist."
+    ],
+    "home_care": [
+      "Wear sunglasses for light sensitivity.",
+      "Rest eyes and follow anti-inflammatory treatment plan strictly."
+    ],
+    "when_to_see_doctor": [
+      "Urgent same-day or next-day eye specialist assessment is recommended."
+    ],
+    "emergency_signs": [
+      "Sudden severe pain, redness, light sensitivity, or vision drop requires immediate emergency eye care."
+    ]
+  }
+}

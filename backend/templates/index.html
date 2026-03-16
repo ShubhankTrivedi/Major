@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthScan | Skin Disease Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>HealthScan</h1>
+      <p class="subtitle">AI skin disease screening with personalized next-step guidance</p>
+
+      <div class="upload-box">
+        <label for="scanType">Select scan type</label>
+        <select id="scanType">
+          <option value="skin">Skin Disease</option>
+          <option value="eye">Eye Disease</option>
+        </select>
+        <label for="imageInput">Upload scan image</label>
+        <input type="file" id="imageInput" accept="image/*" />
+        <button id="analyzeBtn">Analyze Image</button>
+      </div>
+
+      <div id="result" class="result hidden"></div>
+
+      <div class="doctor-box">
+        <h3>Find Nearby Doctors</h3>
+        <div class="doctor-inputs">
+          <input id="city" type="text" placeholder="City" />
+          <input id="state" type="text" placeholder="State" />
+          <button id="doctorBtn">Search</button>
+        </div>
+        <ul id="doctorList" class="doctor-list"></ul>
+      </div>
+    </section>
+
+    <section class="panel chat-panel">
+      <h2>Care Assistant Chatbot</h2>
+      <p class="chat-note">Chat activates after image analysis.</p>
+      <div id="chatWindow" class="chat-window"></div>
+      <div class="chat-input-row">
+        <input id="chatInput" type="text" placeholder="Ask what to do next..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

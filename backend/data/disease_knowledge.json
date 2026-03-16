@@ -1,0 +1,128 @@
+{
+  "Melanoma": {
+    "overview": "Melanoma is a serious skin cancer and needs urgent dermatologist evaluation.",
+    "immediate_steps": [
+      "Book an in-person dermatology appointment as soon as possible.",
+      "Avoid sun exposure on the lesion and do not pick or scratch it."
+    ],
+    "home_care": [
+      "Use SPF 30+ sunscreen daily and wear protective clothing.",
+      "Photograph the lesion weekly to monitor color/shape changes."
+    ],
+    "when_to_see_doctor": [
+      "Seek specialist review within 24-72 hours.",
+      "If lesion changes rapidly, use urgent care or emergency services."
+    ],
+    "emergency_signs": [
+      "Active bleeding, ulceration, severe pain, or swollen lymph nodes."
+    ]
+  },
+  "Basal Cell Carcinoma": {
+    "overview": "Basal cell carcinoma is usually slow growing but should be treated by a dermatologist.",
+    "immediate_steps": [
+      "Arrange a dermatologist appointment for biopsy confirmation.",
+      "Protect the area from sun and avoid irritating products."
+    ],
+    "home_care": [
+      "Apply a gentle moisturizer to reduce irritation.",
+      "Use sunscreen and avoid tanning beds."
+    ],
+    "when_to_see_doctor": [
+      "See a dermatologist within 1-2 weeks.",
+      "Sooner if lesion bleeds, grows, or becomes painful."
+    ],
+    "emergency_signs": [
+      "Fast spreading redness, severe pain, or repeated heavy bleeding."
+    ]
+  },
+  "Actinic Keratosis": {
+    "overview": "Actinic keratosis is a precancerous lesion linked to sun damage.",
+    "immediate_steps": [
+      "Schedule dermatology review for treatment planning.",
+      "Avoid sun exposure and protect the lesion with clothing/sunscreen."
+    ],
+    "home_care": [
+      "Keep skin moisturized with fragrance-free cream.",
+      "Continue strict UV protection daily."
+    ],
+    "when_to_see_doctor": [
+      "Consult dermatologist within 2-4 weeks.",
+      "Earlier if the lesion thickens, bleeds, or becomes tender."
+    ],
+    "emergency_signs": [
+      "Sudden ulceration with infection signs (pus, fever, severe pain)."
+    ]
+  },
+  "Benign Keratosis": {
+    "overview": "Benign keratosis lesions are often non-cancerous but can mimic serious conditions.",
+    "immediate_steps": [
+      "Monitor size, color, and texture over time.",
+      "Avoid scratching or harsh topical chemicals."
+    ],
+    "home_care": [
+      "Use mild cleanser and moisturizer.",
+      "Apply sunscreen to prevent additional sun damage."
+    ],
+    "when_to_see_doctor": [
+      "Get non-urgent skin check if lesion changes appearance.",
+      "See doctor sooner for pain, bleeding, or rapid growth."
+    ],
+    "emergency_signs": [
+      "Signs of infection, severe pain, or persistent bleeding."
+    ]
+  },
+  "Dermatofibroma": {
+    "overview": "Dermatofibroma is usually benign and stable over time.",
+    "immediate_steps": [
+      "Observe for size or color changes.",
+      "Avoid repeated trauma to the area."
+    ],
+    "home_care": [
+      "Keep skin moisturized and clean.",
+      "Use sun protection if lesion is exposed."
+    ],
+    "when_to_see_doctor": [
+      "Book routine dermatology visit if diagnosis is uncertain.",
+      "Prompt review if lesion enlarges or becomes painful."
+    ],
+    "emergency_signs": [
+      "Rapid enlargement with severe pain or bleeding."
+    ]
+  },
+  "Melanocytic Nevus": {
+    "overview": "Most nevi (moles) are benign, but changing moles need medical assessment.",
+    "immediate_steps": [
+      "Track ABCDE changes: asymmetry, border, color, diameter, evolving.",
+      "Avoid sunburn and UV overexposure."
+    ],
+    "home_care": [
+      "Use daily sunscreen and protective clothing.",
+      "Take monthly photos for trend comparison."
+    ],
+    "when_to_see_doctor": [
+      "Routine skin check if stable.",
+      "Prompt dermatology review for any ABCDE change."
+    ],
+    "emergency_signs": [
+      "Sudden bleeding, ulceration, or very rapid change in days."
+    ]
+  },
+  "Vascular Lesion": {
+    "overview": "Vascular lesions are often benign but may need treatment if symptomatic.",
+    "immediate_steps": [
+      "Avoid trauma/friction at the lesion site.",
+      "Monitor for recurrent bleeding or fast enlargement."
+    ],
+    "home_care": [
+      "Keep area protected from injury.",
+      "Use clean dressing if minor bleeding occurs."
+    ],
+    "when_to_see_doctor": [
+      "Arrange routine review if the lesion persists or changes.",
+      "Urgent review if frequent bleeding occurs."
+    ],
+    "emergency_signs": [
+      "Heavy bleeding that does not stop, severe swelling, or infection signs."
+    ]
+  }
+}

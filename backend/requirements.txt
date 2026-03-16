@@ -1,0 +1,9 @@
+# Runtime dependencies for serving the app
+flask>=3.0,<3.2
+torch>=2.2
+torchvision>=0.17
+pillow>=10.0
+requests>=2.31
+langchain>=0.3.0
+langchain-google-genai>=2.0.0
+python-dotenv>=1.0

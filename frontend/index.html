@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HealthSca – AI Healthcare Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      text-align: center;
+      padding: 40px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    button {
+      padding: 10px 20px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    #result {
+      margin-top: 20px;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h2>HealthS]can</h2>
+    <p>Upload a skin image</p>
+
+    <input type="file" id="imageInput" accept="image/*">
+    <br><br>
+    <button onclick="uploadImage()">Analyze</button>
+
+    <div id="result"></div>
+  </div>
+
+<script>
+async function uploadImage() {
+    const fileInput = document.getElementById('imageInput');
+    const resultDiv = document.getElementById('result');
+    
+    if (fileInput.files.length === 0) {
+        alert("Please select an image first!");
+        return;
+    }
+
+    const formData = new FormData();
+    formData.append('file', fileInput.files[0]); // Matches 'file' in main.py 
+
+    resultDiv.innerHTML = "Processing...";
+
+    try {
+        const response = await fetch('http://localhost:8000/predict/skin', {
+            method: 'POST',
+            body: formData
+        });
+
+        if (response.ok) {
+            const data = await response.json();
+            // Updated keys to match your FastAPI return statement 
+            resultDiv.innerHTML = `
+                <div style="border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+                    <h3 style="margin-top: 0;">Result: ${data.predicted_disease}</h3>
+                    <p><strong>Confidence:</strong> ${data.confidence_percentage}%</p>
+                    <p><strong>Risk Level:</strong> <span style="color: ${data.risk_level === 'High' ? 'red' : 'green'}">${data.risk_level}</span></p>
+                    <hr>
+                    <p style="font-size: 0.8em; color: #666;"><em>${data.disclaimer}</em></p>
+                </div>
+            `;
+        } else {
+            resultDiv.innerHTML = "Error: Could not process image.";
+        }
+    } catch (error) {
+        console.error("Error:", error);
+        resultDiv.innerHTML = "Error: Connection to server failed. Is Uvicorn running?";
+    }
+}
+</script>
+
+</body>
+</html>
